@@ -1,0 +1,1201 @@
+topic	term	meaning
+PRE_A1-01	letter	chữ cái
+PRE_A1-01	vowel	nguyên âm
+PRE_A1-01	consonant	phụ âm
+PRE_A1-01	capital letter	chữ hoa
+PRE_A1-01	small letter	chữ thường
+PRE_A1-01	alphabet	bảng chữ cái
+PRE_A1-01	spell it	đánh vần từ đó
+PRE_A1-01	say it again	nói lại
+PRE_A1-01	write it down	viết xuống
+PRE_A1-01	say it slowly	nói chậm
+PRE_A1-01	repeat after me	lặp lại theo tôi
+PRE_A1-01	the letter A	chữ A
+PRE_A1-02	good morning	chào buổi sáng
+PRE_A1-02	good afternoon	chào buổi chiều
+PRE_A1-02	good evening	chào buổi tối
+PRE_A1-02	good night	chúc ngủ ngon
+PRE_A1-02	see you soon	hẹn sớm gặp lại
+PRE_A1-02	take care	giữ gìn sức khỏe
+PRE_A1-02	have a nice day	chúc một ngày vui
+PRE_A1-02	I'm fine	tôi khỏe
+PRE_A1-02	and you	còn bạn
+PRE_A1-02	welcome back	chào mừng trở lại
+PRE_A1-02	bye for now	tạm biệt nhé
+PRE_A1-02	see you tomorrow	hẹn gặp ngày mai
+PRE_A1-03	I'm from	tôi đến từ
+PRE_A1-03	hometown	quê nhà
+PRE_A1-03	years old	tuổi
+PRE_A1-03	my country	đất nước tôi
+PRE_A1-03	city center	trung tâm thành phố
+PRE_A1-03	born in	sinh tại
+PRE_A1-03	grow up	lớn lên
+PRE_A1-03	where I live	nơi tôi sống
+PRE_A1-03	how old	bao nhiêu tuổi
+PRE_A1-03	what country	nước nào
+PRE_A1-03	my address	địa chỉ của tôi
+PRE_A1-03	far from here	xa nơi này
+PRE_A1-04	half past	rưỡi
+PRE_A1-04	quarter past	hơn mười lăm phút
+PRE_A1-04	quarter to	kém mười lăm phút
+PRE_A1-04	at midnight	lúc nửa đêm
+PRE_A1-04	on Monday	vào thứ Hai
+PRE_A1-04	this morning	sáng nay
+PRE_A1-04	next week	tuần tới
+PRE_A1-04	last month	tháng trước
+PRE_A1-04	weekday	ngày trong tuần
+PRE_A1-04	weekend	cuối tuần
+PRE_A1-04	what time	mấy giờ
+PRE_A1-04	today's date	ngày hôm nay
+PRE_A1-05	mother	mẹ
+PRE_A1-05	father	bố
+PRE_A1-05	parents	cha mẹ
+PRE_A1-05	grandma	bà
+PRE_A1-05	grandpa	ông
+PRE_A1-05	brother	anh hoặc em trai
+PRE_A1-05	sister	chị hoặc em gái
+PRE_A1-05	son	con trai
+PRE_A1-05	daughter	con gái
+PRE_A1-05	baby	em bé
+PRE_A1-05	this is my family	đây là gia đình tôi
+PRE_A1-05	family member	thành viên gia đình
+PRE_A1-06	black	màu đen
+PRE_A1-06	white	màu trắng
+PRE_A1-06	red	màu đỏ
+PRE_A1-06	yellow	màu vàng
+PRE_A1-06	brown	màu nâu
+PRE_A1-06	gray	màu xám
+PRE_A1-06	notebook	sổ tay
+PRE_A1-06	eraser	cục tẩy
+PRE_A1-06	ruler	thước kẻ
+PRE_A1-06	pencil case	hộp bút
+PRE_A1-06	water bottle	chai nước
+PRE_A1-06	school bag	cặp đi học
+PRE_A1-07	bedroom	phòng ngủ
+PRE_A1-07	bathroom	phòng tắm
+PRE_A1-07	kitchen	nhà bếp
+PRE_A1-07	bed	giường
+PRE_A1-07	chair	ghế
+PRE_A1-07	desk	bàn học
+PRE_A1-07	bookshelf	kệ sách
+PRE_A1-07	window	cửa sổ
+PRE_A1-07	under the table	dưới bàn
+PRE_A1-07	on the wall	trên tường
+PRE_A1-07	in the box	trong hộp
+PRE_A1-07	behind the door	sau cửa
+PRE_A1-08	bread	bánh mì
+PRE_A1-08	rice	cơm hoặc gạo
+PRE_A1-08	egg	trứng
+PRE_A1-08	cheese	phô mai
+PRE_A1-08	apple	táo
+PRE_A1-08	banana	chuối
+PRE_A1-08	orange juice	nước cam
+PRE_A1-08	cup of tea	tách trà
+PRE_A1-08	a glass of milk	một ly sữa
+PRE_A1-08	I'm hungry	tôi đói
+PRE_A1-08	I'm thirsty	tôi khát
+PRE_A1-08	just a little	chỉ một ít
+PRE_A1-09	get up	thức dậy
+PRE_A1-09	wash my face	rửa mặt
+PRE_A1-09	have breakfast	ăn sáng
+PRE_A1-09	go to school	đi học
+PRE_A1-09	have dinner	ăn tối
+PRE_A1-09	go to sleep	đi ngủ
+PRE_A1-09	every morning	mỗi sáng
+PRE_A1-09	at night	vào ban đêm
+PRE_A1-09	in the afternoon	vào buổi chiều
+PRE_A1-09	before class	trước giờ học
+PRE_A1-09	early	sớm
+PRE_A1-09	late	muộn
+PRE_A1-10	what's your name	bạn tên gì
+PRE_A1-10	where are you from	bạn đến từ đâu
+PRE_A1-10	do you like	bạn có thích không
+PRE_A1-10	what's your favorite	bạn thích nhất điều gì
+PRE_A1-10	do you have	bạn có không
+PRE_A1-10	are you a student	bạn là học sinh à
+PRE_A1-10	which one	cái nào
+PRE_A1-10	how many	bao nhiêu
+PRE_A1-10	which class	lớp nào
+PRE_A1-10	sorry, I didn't hear	xin lỗi, tôi chưa nghe rõ
+PRE_A1-10	yes, I do	vâng, tôi có
+PRE_A1-10	no, I'm not	không, tôi không
+A2-01	woke up late	dậy muộn
+A2-01	left the house	ra khỏi nhà
+A2-01	missed the alarm	không nghe báo thức
+A2-01	picked up lunch	mua đồ ăn trưa
+A2-01	ran into someone	tình cờ gặp ai
+A2-01	on the way back	trên đường về
+A2-01	at lunchtime	vào giờ ăn trưa
+A2-01	later that day	muộn hơn trong ngày
+A2-01	ended up	cuối cùng lại
+A2-01	got caught in the rain	gặp mưa bất chợt
+A2-01	went straight home	về nhà ngay
+A2-01	by then	lúc ấy
+A2-02	childhood memory	kỷ niệm thời thơ ấu
+A2-02	a special occasion	dịp đặc biệt
+A2-02	remind me of	gợi tôi nhớ về
+A2-02	used to go	trước đây thường đi
+A2-02	for the first time	lần đầu tiên
+A2-02	still remember	vẫn còn nhớ
+A2-02	by chance	tình cờ
+A2-02	caught me by surprise	làm tôi bất ngờ
+A2-02	turned out well	kết thúc tốt đẹp
+A2-02	felt proud	cảm thấy tự hào
+A2-02	take me back	gợi lại ngày xưa
+A2-02	a day to remember	một ngày đáng nhớ
+A2-03	be free on Saturday	rảnh thứ Bảy
+A2-03	sounds like a plan	nghe được đấy
+A2-03	check the opening hours	kiểm tra giờ mở cửa
+A2-03	depends on the weather	tùy thời tiết
+A2-03	make a reservation	đặt chỗ
+A2-03	work around your schedule	sắp xếp theo lịch của bạn
+A2-03	meet halfway	gặp ở điểm giữa
+A2-03	backup plan	kế hoạch dự phòng
+A2-03	stay flexible	linh hoạt
+A2-03	get there early	đến sớm
+A2-03	change our plans	đổi kế hoạch
+A2-03	keep me posted	báo tôi biết nhé
+A2-04	plan to	dự định
+A2-04	hope to	hy vọng sẽ
+A2-04	save up	để dành tiền
+A2-04	sign up for a course	đăng ký một khóa
+A2-04	decide on	quyết định chọn
+A2-04	start looking for	bắt đầu tìm
+A2-04	in the next few months	trong vài tháng tới
+A2-04	long-term plan	kế hoạch dài hạn
+A2-04	take the first step	làm bước đầu
+A2-04	see how it goes	để xem diễn biến ra sao
+A2-04	give it a try	thử xem
+A2-04	put some money aside	để dành một ít tiền
+A2-05	single room	phòng đơn
+A2-05	double room	phòng đôi
+A2-05	room with a view	phòng có cảnh nhìn đẹp
+A2-05	check in	nhận phòng
+A2-05	check out	trả phòng
+A2-05	available for two nights	còn phòng hai đêm
+A2-05	breakfast included	có kèm bữa sáng
+A2-05	booking confirmation	xác nhận đặt phòng
+A2-05	cancel a booking	hủy đặt phòng
+A2-05	early check-in	nhận phòng sớm
+A2-05	leave my luggage	gửi hành lý
+A2-05	pay at the hotel	thanh toán tại khách sạn
+A2-06	round-trip ticket	vé khứ hồi
+A2-06	one-way fare	giá vé một chiều
+A2-06	direct train	tàu đi thẳng
+A2-06	connecting bus	xe buýt chuyển tuyến
+A2-06	local transport	phương tiện địa phương
+A2-06	travel time	thời gian di chuyển
+A2-06	timetable change	thay đổi giờ chạy
+A2-06	book in advance	đặt trước
+A2-06	travel light	mang hành lý gọn
+A2-06	get around town	di chuyển quanh thành phố
+A2-06	set off early	khởi hành sớm
+A2-06	split the cost	chia tiền
+A2-07	check-in counter	quầy làm thủ tục
+A2-07	boarding pass	thẻ lên máy bay
+A2-07	departure gate	cửa khởi hành
+A2-07	carry-on bag	hành lý xách tay
+A2-07	checked baggage	hành lý ký gửi
+A2-07	security check	kiểm tra an ninh
+A2-07	passport control	kiểm tra hộ chiếu
+A2-07	flight delay	chuyến bay chậm
+A2-07	baggage claim	khu nhận hành lý
+A2-07	final call	thông báo lên máy bay lần cuối
+A2-07	change gates	đổi cửa ra máy bay
+A2-07	miss a connection	lỡ chuyến nối
+A2-08	proof of purchase	bằng chứng mua hàng
+A2-08	return policy	chính sách trả hàng
+A2-08	exchange an item	đổi món hàng
+A2-08	full refund	hoàn tiền toàn bộ
+A2-08	store credit	tiền để mua tại cửa hàng
+A2-08	in good condition	trong tình trạng tốt
+A2-08	wrong size	sai kích cỡ
+A2-08	damaged on arrival	bị hỏng khi nhận
+A2-08	keep the tags	giữ nhãn hàng
+A2-08	try a different size	thử cỡ khác
+A2-08	within thirty days	trong ba mươi ngày
+A2-08	show my receipt	đưa hóa đơn
+A2-09	feel dizzy	cảm thấy chóng mặt
+A2-09	feel unwell	cảm thấy không khỏe
+A2-09	sharp pain	cơn đau nhói
+A2-09	have trouble sleeping	khó ngủ
+A2-09	get worse	trở nặng
+A2-09	allergic to	dị ứng với
+A2-09	medical history	tiền sử bệnh
+A2-09	take my temperature	đo thân nhiệt
+A2-09	how long has it lasted	đã kéo dài bao lâu
+A2-09	prescription	đơn thuốc
+A2-09	follow-up visit	tái khám
+A2-09	side effect	tác dụng phụ
+A2-10	available slot	khung giờ còn trống
+A2-10	book me in	đặt lịch cho tôi
+A2-10	move it to Friday	chuyển sang thứ Sáu
+A2-10	reschedule an appointment	đổi lịch hẹn
+A2-10	cancel in advance	hủy trước
+A2-10	earliest available	giờ trống sớm nhất
+A2-10	work for you	phù hợp với bạn
+A2-10	confirm the date	xác nhận ngày
+A2-10	arrive ten minutes early	đến sớm mười phút
+A2-10	run behind schedule	chậm lịch
+A2-10	stay on the line	giữ máy
+A2-10	put me on the waiting list	đưa tôi vào danh sách chờ
+A2-11	pick up the phone	nhấc máy
+A2-11	put me through	nối máy cho tôi
+A2-11	leave a message	để lại lời nhắn
+A2-11	call me back	gọi lại cho tôi
+A2-11	speak up	nói to lên
+A2-11	line is busy	máy đang bận
+A2-11	wrong number	nhầm số
+A2-11	lost the signal	mất sóng
+A2-11	cut out	bị ngắt quãng
+A2-11	hold on a moment	chờ một lát
+A2-11	voice message	tin nhắn thoại
+A2-11	take a message	ghi lại lời nhắn
+A2-12	come over	qua nhà chơi
+A2-12	would you like to join	bạn có muốn tham gia không
+A2-12	I'd love to	tôi rất muốn
+A2-12	that sounds fun	nghe vui đấy
+A2-12	maybe another time	có lẽ dịp khác
+A2-12	I already have plans	tôi có kế hoạch rồi
+A2-12	thanks for asking	cảm ơn đã mời
+A2-12	bring someone along	rủ ai đi cùng
+A2-12	let you know	báo lại cho bạn
+A2-12	rain check	hẹn dịp khác
+A2-12	count me in	tính tôi tham gia
+A2-12	save me a seat	giữ chỗ cho tôi
+A2-13	outgoing	cởi mở
+A2-13	hard-working	chăm chỉ
+A2-13	reliable	đáng tin
+A2-13	easygoing	dễ tính
+A2-13	short-tempered	nóng tính
+A2-13	curious	tò mò
+A2-13	independent	độc lập
+A2-13	honest	trung thực
+A2-13	generous	hào phóng
+A2-13	have a sense of humor	có khiếu hài hước
+A2-13	take things seriously	coi trọng mọi việc
+A2-13	get nervous easily	dễ hồi hộp
+A2-14	good value	đáng tiền
+A2-14	within my budget	trong ngân sách
+A2-14	more practical	thiết thực hơn
+A2-14	less convenient	kém thuận tiện
+A2-14	slightly cheaper	rẻ hơn một chút
+A2-14	much easier	dễ hơn nhiều
+A2-14	work better	hoạt động tốt hơn
+A2-14	meet my needs	đáp ứng nhu cầu
+A2-14	make up my mind	quyết định
+A2-14	go for this one	chọn món này
+A2-14	has more space	có nhiều chỗ hơn
+A2-14	worth the extra cost	đáng trả thêm
+A2-15	main square	quảng trường chính
+A2-15	old town	khu phố cổ
+A2-15	popular attraction	điểm tham quan nổi tiếng
+A2-15	pedestrian street	phố đi bộ
+A2-15	take a guided tour	đi tham quan có hướng dẫn
+A2-15	public transport network	mạng lưới giao thông công cộng
+A2-15	must-see place	nơi nên ghé
+A2-15	street food stall	quầy đồ ăn đường phố
+A2-15	within walking distance	đủ gần để đi bộ
+A2-15	in the heart of	ngay giữa
+A2-15	best time to visit	thời điểm ghé tốt nhất
+A2-15	get a feel for	cảm nhận được
+A2-16	country lane	đường làng
+A2-16	open fields	những cánh đồng rộng
+A2-16	farm animals	vật nuôi ở trang trại
+A2-16	grow vegetables	trồng rau
+A2-16	run a small farm	điều hành trang trại nhỏ
+A2-16	fresh air	không khí trong lành
+A2-16	quiet surroundings	khung cảnh yên tĩnh
+A2-16	know your neighbors	biết hàng xóm
+A2-16	fewer services	ít dịch vụ hơn
+A2-16	get away from the city	rời xa thành phố
+A2-16	pace of life	nhịp sống
+A2-16	depend on a car	phụ thuộc vào ô tô
+A2-17	main character	nhân vật chính
+A2-17	plot twist	cú ngoặt cốt truyện
+A2-17	opening scene	cảnh mở đầu
+A2-17	based on a true story	dựa trên chuyện có thật
+A2-17	be set in	lấy bối cảnh ở
+A2-17	play the lead	đóng vai chính
+A2-17	happy ending	kết thúc có hậu
+A2-17	film review	bài đánh giá phim
+A2-17	avoid spoilers	tránh tiết lộ nội dung
+A2-17	worth watching	đáng xem
+A2-17	hold my attention	giữ sự chú ý của tôi
+A2-17	watch with subtitles	xem với phụ đề
+A2-18	lead singer	ca sĩ hát chính
+A2-18	catchy tune	giai điệu dễ nhớ
+A2-18	sing along	hát theo
+A2-18	live performance	buổi biểu diễn trực tiếp
+A2-18	play an instrument	chơi nhạc cụ
+A2-18	form a band	lập ban nhạc
+A2-18	keep the beat	giữ nhịp
+A2-18	learn the lyrics	học lời bài hát
+A2-18	background music	nhạc nền
+A2-18	turn the volume down	vặn nhỏ tiếng
+A2-18	music festival	lễ hội âm nhạc
+A2-18	favorite track	bài nhạc yêu thích
+A2-19	scroll through	lướt qua
+A2-19	post a photo	đăng ảnh
+A2-19	share a link	chia sẻ đường dẫn
+A2-19	private account	tài khoản riêng tư
+A2-19	follow someone	theo dõi ai
+A2-19	unfollow a page	bỏ theo dõi trang
+A2-19	comment on	bình luận về
+A2-19	turn off notifications	tắt thông báo
+A2-19	tag a friend	gắn thẻ bạn
+A2-19	go viral	lan truyền mạnh
+A2-19	direct message	tin nhắn trực tiếp
+A2-19	screen time	thời gian sử dụng màn hình
+A2-20	stop working	ngừng hoạt động
+A2-20	plug it in	cắm điện
+A2-20	turn it back on	bật lại
+A2-20	run out of battery	hết pin
+A2-20	show an error message	hiện thông báo lỗi
+A2-20	come loose	bị lỏng
+A2-20	make a strange noise	phát tiếng lạ
+A2-20	try another cable	thử dây khác
+A2-20	reset the device	đặt lại thiết bị
+A2-20	check the settings	kiểm tra cài đặt
+A2-20	happen every time	xảy ra mỗi lần
+A2-20	ask for help	nhờ giúp đỡ
+B1-01	previous role	vị trí trước đây
+B1-01	be responsible for	chịu trách nhiệm về
+B1-01	daily duties	nhiệm vụ hằng ngày
+B1-01	deal with customers	làm việc với khách hàng
+B1-01	train new staff	đào tạo nhân viên mới
+B1-01	handle complaints	xử lý khiếu nại
+B1-01	meet a target	đạt chỉ tiêu
+B1-01	work under pressure	làm việc dưới áp lực
+B1-01	gain hands-on experience	tích lũy kinh nghiệm thực tế
+B1-01	take on extra work	nhận thêm việc
+B1-01	learn on the job	học trong khi làm
+B1-01	make a contribution	đóng góp
+B1-02	apply for a position	ứng tuyển một vị trí
+B1-02	job description	mô tả công việc
+B1-02	relevant experience	kinh nghiệm liên quan
+B1-02	career break	thời gian tạm nghỉ
+B1-02	key strength	điểm mạnh chính
+B1-02	area for improvement	điểm cần cải thiện
+B1-02	give a concrete example	cho ví dụ cụ thể
+B1-02	face a challenge	đối mặt thử thách
+B1-02	take initiative	chủ động
+B1-02	achieve a result	đạt kết quả
+B1-02	start date	ngày bắt đầu
+B1-02	ask about next steps	hỏi bước tiếp theo
+B1-03	project goal	mục tiêu dự án
+B1-03	target audience	đối tượng hướng đến
+B1-03	deliver a result	tạo ra kết quả
+B1-03	key milestone	cột mốc chính
+B1-03	project scope	phạm vi dự án
+B1-03	project timeline	tiến độ dự án
+B1-03	track progress	theo dõi tiến độ
+B1-03	measure success	đo lường thành công
+B1-03	initial budget	ngân sách ban đầu
+B1-03	assign roles	phân vai
+B1-03	shared purpose	mục đích chung
+B1-03	expected outcome	kết quả mong đợi
+B1-04	step by step	từng bước
+B1-04	fill in a form	điền biểu mẫu
+B1-04	submit a request	gửi yêu cầu
+B1-04	check for mistakes	kiểm tra lỗi
+B1-04	get approval	xin phê duyệt
+B1-04	hand over the task	bàn giao công việc
+B1-04	follow the instructions	làm theo hướng dẫn
+B1-04	skip a step	bỏ qua một bước
+B1-04	double-check	kiểm tra lại
+B1-04	record the result	ghi kết quả
+B1-04	follow up on a request	theo dõi yêu cầu
+B1-04	finish the process	hoàn thành quy trình
+B1-05	set the agenda	lập chương trình cuộc họp
+B1-05	take minutes	ghi biên bản
+B1-05	bring up a point	nêu một ý
+B1-05	give an update	cập nhật
+B1-05	hear everyone out	nghe hết ý mọi người
+B1-05	stay on topic	bám sát chủ đề
+B1-05	move on to the next item	chuyển sang mục tiếp theo
+B1-05	agree on next steps	chốt bước tiếp
+B1-05	wrap up	kết thúc
+B1-05	follow up by email	trao đổi tiếp qua email
+B1-05	invite comments	mời góp ý
+B1-05	open the discussion	bắt đầu thảo luận
+B1-06	on track	đúng tiến độ
+B1-06	ahead of schedule	sớm hơn kế hoạch
+B1-06	behind schedule	chậm tiến độ
+B1-06	work in progress	công việc đang làm
+B1-06	almost complete	gần hoàn thành
+B1-06	run into a problem	gặp vấn đề
+B1-06	wait for input	chờ ý kiến đầu vào
+B1-06	clear a blocker	gỡ vướng mắc
+B1-06	meet the deadline	kịp hạn
+B1-06	give an estimate	đưa ước tính
+B1-06	next priority	việc ưu tiên tiếp theo
+B1-06	flag a delay	báo nguy cơ chậm
+B1-07	error message	thông báo lỗi
+B1-07	expected behavior	hành vi mong đợi
+B1-07	actual behavior	hành vi thực tế
+B1-07	reproduce the issue	tái hiện sự cố
+B1-07	steps to reproduce	các bước tái hiện
+B1-07	happens on startup	xảy ra khi khởi động
+B1-07	screen goes blank	màn hình trống
+B1-07	app freezes	ứng dụng bị đơ
+B1-07	software version	phiên bản phần mềm
+B1-07	device settings	cài đặt thiết bị
+B1-07	attach a screenshot	đính kèm ảnh màn hình
+B1-07	report an issue	báo lỗi
+B1-08	main reason	nguyên nhân chính
+B1-08	direct cause	nguyên nhân trực tiếp
+B1-08	contributing factor	yếu tố góp phần
+B1-08	lead to	dẫn đến
+B1-08	result from	bắt nguồn từ
+B1-08	happen because of	xảy ra vì
+B1-08	have an effect on	có ảnh hưởng đến
+B1-08	make the problem worse	làm vấn đề tệ hơn
+B1-08	rule out a cause	loại trừ một nguyên nhân
+B1-08	point to a problem	cho thấy có vấn đề
+B1-08	find out why	tìm hiểu lý do
+B1-08	cause and effect	nguyên nhân và kết quả
+B1-09	suggest a change	đề xuất thay đổi
+B1-09	try a workaround	thử cách xử lý tạm
+B1-09	fix the issue	khắc phục vấn đề
+B1-09	lower the cost	giảm chi phí
+B1-09	prevent it happening again	ngăn lặp lại
+B1-09	test an idea	kiểm thử ý tưởng
+B1-09	put a plan into practice	đưa kế hoạch vào thực tế
+B1-09	offer an alternative	đưa phương án khác
+B1-09	practical solution	giải pháp thiết thực
+B1-09	address the cause	xử lý nguyên nhân
+B1-09	make it easier	làm cho dễ hơn
+B1-09	choose the best option	chọn phương án tốt nhất
+B1-10	check in with	hỏi thăm hoặc cập nhật với
+B1-10	get in touch	liên hệ
+B1-10	share a file	chia sẻ tệp
+B1-10	ask for a hand	nhờ giúp một tay
+B1-10	cover a shift	làm thay một ca
+B1-10	take over	tạm tiếp quản
+B1-10	pass on a message	chuyển lời nhắn
+B1-10	ask for clarification	yêu cầu nói rõ
+B1-10	keep someone informed	cập nhật cho ai
+B1-10	make time for	dành thời gian cho
+B1-10	get back to you	phản hồi lại bạn
+B1-10	set up a quick call	sắp xếp cuộc gọi ngắn
+B1-11	give constructive feedback	góp ý xây dựng
+B1-11	be specific	nói cụ thể
+B1-11	point out a problem	chỉ ra vấn đề
+B1-11	give credit	ghi nhận công sức
+B1-11	highlight what worked	nêu điều đã làm tốt
+B1-11	room for improvement	dư địa cải thiện
+B1-11	offer a suggestion	đưa gợi ý
+B1-11	come across as	tạo cảm giác là
+B1-11	focus on the work	tập trung vào công việc
+B1-11	ask for their view	hỏi quan điểm của họ
+B1-11	follow up later	trao đổi tiếp sau
+B1-11	respond positively	phản hồi tích cực
+B1-12	I see your point	tôi hiểu ý bạn
+B1-12	agree in part	đồng ý một phần
+B1-12	have a different view	có quan điểm khác
+B1-12	not quite convinced	chưa hẳn bị thuyết phục
+B1-12	raise a concern	nêu lo ngại
+B1-12	make a fair point	nêu ý hợp lý
+B1-12	back up a claim	đưa căn cứ cho nhận định
+B1-12	see it differently	nhìn nhận khác
+B1-12	agree to disagree	chấp nhận khác biệt
+B1-12	to some extent	đến một mức nào đó
+B1-12	from my point of view	theo góc nhìn của tôi
+B1-12	go along with	đồng tình với
+B1-13	main advantage	ưu điểm chính
+B1-13	clear drawback	nhược điểm rõ ràng
+B1-13	on the one hand	một mặt
+B1-13	on the other hand	mặt khác
+B1-13	weigh the options	cân nhắc các lựa chọn
+B1-13	long-term benefit	lợi ích dài hạn
+B1-13	short-term cost	chi phí ngắn hạn
+B1-13	make a trade-off	chấp nhận đánh đổi
+B1-13	worth the effort	đáng công
+B1-13	outweigh the risks	lớn hơn rủi ro
+B1-13	what matters most	điều quan trọng nhất
+B1-13	reach a balanced view	đưa ra cái nhìn cân bằng
+B1-14	introduce the topic	giới thiệu chủ đề
+B1-14	outline the main points	nêu các ý chính
+B1-14	draw attention to	thu hút chú ý đến
+B1-14	illustrate with an example	minh họa bằng ví dụ
+B1-14	move on to	chuyển sang
+B1-14	briefly explain	giải thích ngắn
+B1-14	sum up	tóm lại
+B1-14	take questions	nhận câu hỏi
+B1-14	speak at a steady pace	nói với nhịp ổn định
+B1-14	make eye contact	giao tiếp bằng mắt
+B1-14	main takeaway	ý chính cần nhớ
+B1-14	end on a clear note	kết bằng một ý rõ
+B1-15	set priorities	đặt thứ tự ưu tiên
+B1-15	make a to-do list	lập danh sách việc
+B1-15	block out time	chặn khung giờ
+B1-15	fit something in	xen một việc vào
+B1-15	put off a task	trì hoãn việc
+B1-15	run out of time	hết thời gian
+B1-15	finish early	hoàn thành sớm
+B1-15	allow extra time	chừa thêm thời gian
+B1-15	stick to a schedule	theo đúng lịch
+B1-15	break a task down	chia nhỏ việc
+B1-15	avoid distractions	tránh xao nhãng
+B1-15	hand off a task	chuyển giao một việc
+B1-16	work remotely	làm việc từ xa
+B1-16	home office	góc làm việc tại nhà
+B1-16	join a video call	tham gia gọi video
+B1-16	share your screen	chia sẻ màn hình
+B1-16	mute your microphone	tắt mic
+B1-16	stable connection	kết nối ổn định
+B1-16	flexible hours	giờ làm linh hoạt
+B1-16	time zone	múi giờ
+B1-16	stay connected	giữ liên lạc
+B1-16	set working hours	ấn định giờ làm việc
+B1-16	work independently	làm việc độc lập
+B1-16	turn off work alerts	tắt thông báo công việc
+B1-17	communication style	phong cách giao tiếp
+B1-17	social norm	chuẩn mực xã hội
+B1-17	make an assumption	đưa ra giả định
+B1-17	give someone space	cho ai khoảng riêng
+B1-17	avoid stereotypes	tránh định kiến
+B1-17	misread a signal	hiểu sai tín hiệu
+B1-17	take something personally	cho rằng nhắm vào mình
+B1-17	show respect	thể hiện tôn trọng
+B1-17	check what someone meant	hỏi lại ý người nói
+B1-17	adapt your tone	điều chỉnh giọng điệu
+B1-17	use clear language	dùng lời rõ ràng
+B1-17	find common ground	tìm điểm chung
+B1-18	career path	đường nghề nghiệp
+B1-18	build a skill	phát triển kỹ năng
+B1-18	change careers	đổi nghề
+B1-18	take a course	tham gia khóa học
+B1-18	seek a promotion	tìm cơ hội thăng tiến
+B1-18	gain a qualification	lấy chứng chỉ
+B1-18	seek advice	tìm lời khuyên
+B1-18	take on more responsibility	nhận thêm trách nhiệm
+B1-18	make a plan	lập kế hoạch
+B1-18	reach a milestone	đạt cột mốc
+B1-18	set a realistic goal	đặt mục tiêu thực tế
+B1-18	track your development	theo dõi sự phát triển
+B1-19	learn by doing	học bằng cách làm
+B1-19	build confidence	xây tự tin
+B1-19	practice regularly	luyện đều
+B1-19	pick up new words	tiếp thu từ mới
+B1-19	keep a vocabulary notebook	ghi sổ từ vựng
+B1-19	use words in context	dùng từ theo ngữ cảnh
+B1-19	notice patterns	nhận ra mẫu
+B1-19	self-correct	tự sửa
+B1-19	listen for meaning	nghe để hiểu ý
+B1-19	review at intervals	ôn theo khoảng cách
+B1-19	get feedback	nhận phản hồi
+B1-19	speak without notes	nói không nhìn ghi chú
+B1-20	smart device	thiết bị thông minh
+B1-20	set a reminder	đặt nhắc nhở
+B1-20	track daily activity	theo dõi hoạt động hằng ngày
+B1-20	share my location	chia sẻ vị trí
+B1-20	online payment	thanh toán trực tuyến
+B1-20	download an update	tải bản cập nhật
+B1-20	manage notifications	quản lý thông báo
+B1-20	turn on airplane mode	bật chế độ máy bay
+B1-20	store files online	lưu tệp trực tuyến
+B1-20	protect a password	bảo vệ mật khẩu
+B1-20	limit phone use	hạn chế dùng điện thoại
+B1-20	depend too much on	phụ thuộc quá nhiều vào
+B1-21	school system	hệ thống trường học
+B1-21	learning outcome	kết quả học tập
+B1-21	take an exam	thi
+B1-21	pass a course	qua môn
+B1-21	classroom activity	hoạt động trong lớp
+B1-21	hands-on learning	học qua thực hành
+B1-21	student support	hỗ trợ học sinh
+B1-21	class size	sĩ số
+B1-21	assess progress	đánh giá tiến bộ
+B1-21	access to education	tiếp cận giáo dục
+B1-21	learning materials	học liệu
+B1-21	work at your own pace	học theo nhịp của mình
+B1-22	sort waste	phân loại rác
+B1-22	reuse containers	tái sử dụng hộp đựng
+B1-22	save electricity	tiết kiệm điện
+B1-22	reduce plastic use	giảm dùng nhựa
+B1-22	food waste	lãng phí thực phẩm
+B1-22	protect wildlife	bảo vệ động vật hoang dã
+B1-22	air pollution	ô nhiễm không khí
+B1-22	water shortage	thiếu nước
+B1-22	recycling bin	thùng tái chế
+B1-22	clean up a park	dọn rác trong công viên
+B1-22	use public transport	dùng giao thông công cộng
+B1-22	take small steps	thực hiện bước nhỏ
+B1-23	monthly budget	ngân sách tháng
+B1-23	fixed expense	chi phí cố định
+B1-23	cut back on	cắt giảm
+B1-23	spend wisely	chi tiêu hợp lý
+B1-23	save for emergencies	tiết kiệm cho tình huống khẩn cấp
+B1-23	keep track of spending	theo dõi chi tiêu
+B1-23	pay a bill	thanh toán hóa đơn
+B1-23	cover basic costs	đủ trả chi phí thiết yếu
+B1-23	unexpected expense	chi phí bất ngờ
+B1-23	buy on impulse	mua bốc đồng
+B1-23	compare prices	so sánh giá
+B1-23	live within your means	sống trong khả năng tài chính
+B1-24	set the scene	dựng bối cảnh
+B1-24	at first	lúc đầu
+B1-24	all of a sudden	đột nhiên
+B1-24	while that was happening	trong lúc sự việc diễn ra
+B1-24	at that point	đến lúc đó
+B1-24	turning point	bước ngoặt
+B1-24	decide what to do	quyết định phải làm gì
+B1-24	in the end	cuối cùng
+B1-24	looking back	nhìn lại
+B1-24	learn a lesson	rút kinh nghiệm
+B1-24	bring the story to a close	kết thúc câu chuyện
+B1-24	leave out a detail	lược bỏ chi tiết
+B1-25	clear the air	giải tỏa hiểu lầm
+B1-25	work it out	giải quyết ổn thỏa
+B1-25	come to an agreement	đi đến thống nhất
+B1-25	listen to both sides	nghe cả hai bên
+B1-25	stay calm	giữ bình tĩnh
+B1-25	show understanding	thể hiện thấu hiểu
+B1-25	misunderstand each other	hiểu lầm nhau
+B1-25	meet in the middle	nhượng bộ để gặp nhau ở giữa
+B1-25	make a concession	nhượng bộ
+B1-25	set a boundary	đặt giới hạn
+B1-25	accept an apology	chấp nhận lời xin lỗi
+B1-25	find a fair solution	tìm cách giải quyết công bằng
+B2-01	business requirement	yêu cầu nghiệp vụ
+B2-01	functional requirement	yêu cầu chức năng
+B2-01	nonfunctional requirement	yêu cầu phi chức năng
+B2-01	acceptance criteria	tiêu chí chấp nhận
+B2-01	user story	câu chuyện người dùng
+B2-01	use case	trường hợp sử dụng
+B2-01	define the scope	xác định phạm vi
+B2-01	capture a requirement	ghi nhận yêu cầu
+B2-01	traceability matrix	ma trận truy vết
+B2-01	stakeholder need	nhu cầu của bên liên quan
+B2-01	out of scope	ngoài phạm vi
+B2-01	resolve a conflict between requirements	giải quyết yêu cầu mâu thuẫn
+B2-02	test objective	mục tiêu kiểm thử
+B2-02	test coverage	độ bao phủ kiểm thử
+B2-02	test schedule	lịch kiểm thử
+B2-02	test environment	môi trường kiểm thử
+B2-02	entry criteria	điều kiện bắt đầu
+B2-02	exit criteria	điều kiện kết thúc
+B2-02	risk-based testing	kiểm thử dựa trên rủi ro
+B2-02	allocate resources	phân bổ nguồn lực
+B2-02	set a testing priority	đặt ưu tiên kiểm thử
+B2-02	estimate the effort	ước tính công sức
+B2-02	contingency plan	kế hoạch dự phòng
+B2-02	review the test plan	soát kế hoạch kiểm thử
+B2-03	test case	ca kiểm thử
+B2-03	test data	dữ liệu kiểm thử
+B2-03	precondition	điều kiện tiên quyết
+B2-03	expected result	kết quả mong đợi
+B2-03	actual result	kết quả thực tế
+B2-03	test evidence	bằng chứng kiểm thử
+B2-03	attach a log	đính kèm nhật ký
+B2-03	pass criterion	điều kiện đạt
+B2-03	test run	lượt kiểm thử
+B2-03	reference a requirement	tham chiếu yêu cầu
+B2-03	record a deviation	ghi nhận sai lệch
+B2-03	retest a fix	kiểm thử lại bản sửa
+B2-04	bug triage	phân loại và ưu tiên lỗi
+B2-04	severity level	mức độ nghiêm trọng
+B2-04	release blocker	lỗi chặn phát hành
+B2-04	duplicate issue	lỗi trùng
+B2-04	intermittent issue	lỗi không thường xuyên
+B2-04	assign an owner	giao người phụ trách
+B2-04	escalate the issue	chuyển vấn đề lên cấp xử lý cao hơn
+B2-04	close as duplicate	đóng vì trùng
+B2-04	defer a fix	hoãn bản sửa
+B2-04	verify the impact	xác minh ảnh hưởng
+B2-04	user-facing defect	lỗi người dùng nhìn thấy
+B2-04	reopen a ticket	mở lại phiếu
+B2-05	root cause	nguyên nhân gốc
+B2-05	incident timeline	dòng thời gian sự cố
+B2-05	form a hypothesis	đặt giả thuyết
+B2-05	reconstruct events	tái dựng sự kiện
+B2-05	isolate a variable	cô lập biến
+B2-05	correlation between events	mối tương quan giữa các sự kiện
+B2-05	causal link	mối liên hệ nhân quả
+B2-05	confirm with evidence	xác nhận bằng căn cứ
+B2-05	systemic issue	vấn đề mang tính hệ thống
+B2-05	corrective action	hành động khắc phục
+B2-05	preventive measure	biện pháp phòng ngừa
+B2-05	verify the fix	xác minh bản sửa
+B2-06	target platform	nền tảng đích
+B2-06	legacy environment	môi trường cũ
+B2-06	platform dependency	phụ thuộc nền tảng
+B2-06	check compatibility	kiểm tra tương thích
+B2-06	inventory applications	lập danh sách ứng dụng
+B2-06	data migration	di chuyển dữ liệu
+B2-06	test in staging	kiểm thử ở môi trường tiền sản xuất
+B2-06	cutover window	khung giờ chuyển đổi
+B2-06	rollback procedure	quy trình quay lui
+B2-06	validate data integrity	xác minh tính toàn vẹn dữ liệu
+B2-06	expected downtime	thời gian ngừng dự kiến
+B2-06	phase the rollout	chia đợt triển khai
+B2-07	log entry	mục bản ghi
+B2-07	timestamp	dấu thời gian
+B2-07	request identifier	mã yêu cầu
+B2-07	filter the logs	lọc nhật ký
+B2-07	correlate timestamps	đối chiếu mốc thời gian
+B2-07	baseline metric	chỉ số chuẩn
+B2-07	unusual spike	mức tăng vọt bất thường
+B2-07	missing data point	điểm dữ liệu thiếu
+B2-07	aggregate by hour	tổng hợp theo giờ
+B2-07	extract a trend	rút ra xu hướng
+B2-07	validate the data source	xác minh nguồn dữ liệu
+B2-07	investigate an anomaly	điều tra điểm bất thường
+B2-08	risk exposure	mức độ phơi nhiễm rủi ro
+B2-08	likelihood of occurrence	khả năng xảy ra
+B2-08	potential impact	ảnh hưởng tiềm tàng
+B2-08	risk register	sổ đăng ký rủi ro
+B2-08	risk owner	người phụ trách rủi ro
+B2-08	mitigation plan	kế hoạch giảm thiểu
+B2-08	residual risk	rủi ro còn lại
+B2-08	early warning sign	dấu hiệu cảnh báo sớm
+B2-08	escalation threshold	ngưỡng chuyển cấp
+B2-08	accept a risk	chấp nhận rủi ro
+B2-08	reduce the likelihood	giảm khả năng xảy ra
+B2-08	monitor the exposure	theo dõi mức rủi ro
+B2-09	fixed deadline	hạn cố định
+B2-09	tentative date	ngày tạm tính
+B2-09	time constraint	ràng buộc thời gian
+B2-09	slip by a week	trễ một tuần
+B2-09	move a deadline forward	dời hạn lên sớm
+B2-09	request an extension	xin gia hạn
+B2-09	add a buffer	thêm thời gian dự phòng
+B2-09	deliver in phases	bàn giao từng giai đoạn
+B2-09	reduce the scope	thu hẹp phạm vi
+B2-09	make a commitment	đưa ra cam kết
+B2-09	renegotiate the timeline	đàm phán lại tiến độ
+B2-09	communicate the delay	thông báo việc chậm
+B2-10	chair a meeting	chủ trì cuộc họp
+B2-10	confirm the agenda	xác nhận chương trình
+B2-10	keep to time	bám thời lượng
+B2-10	give someone the floor	mời ai phát biểu
+B2-10	invite a different perspective	mời góc nhìn khác
+B2-10	park the issue	tạm gác vấn đề
+B2-10	clarify the decision	làm rõ quyết định
+B2-10	take a vote	biểu quyết
+B2-10	record action items	ghi các việc cần làm
+B2-10	assign a due date	ấn định hạn
+B2-10	circulate the minutes	gửi biên bản
+B2-10	bring the discussion back	kéo thảo luận về chủ đề
+B2-11	acknowledge a complaint	ghi nhận khiếu nại
+B2-11	take ownership	nhận trách nhiệm
+B2-11	service disruption	gián đoạn dịch vụ
+B2-11	apologize for the inconvenience	xin lỗi vì sự bất tiện
+B2-11	set expectations	thống nhất kỳ vọng
+B2-11	provide a timeframe	đưa khung thời gian
+B2-11	raise a support ticket	mở phiếu hỗ trợ
+B2-11	offer compensation	đề nghị bồi hoàn
+B2-11	personalize the response	cá nhân hóa phản hồi
+B2-11	keep the customer updated	cập nhật cho khách
+B2-11	resolve to their satisfaction	giải quyết để khách hài lòng
+B2-11	follow up after resolution	hỏi lại sau khi xử lý
+B2-12	identify a bottleneck	xác định điểm nghẽn
+B2-12	propose a pilot	đề xuất thử nghiệm nhỏ
+B2-12	streamline the process	tinh gọn quy trình
+B2-12	reduce manual effort	giảm việc thủ công
+B2-12	quantify the benefit	lượng hóa lợi ích
+B2-12	measure before and after	đo trước và sau
+B2-12	gain buy-in	thuyết phục các bên ủng hộ
+B2-12	test the change on a small scale	thử thay đổi ở quy mô nhỏ
+B2-12	limit the rollout	giới hạn triển khai
+B2-12	tweak the approach	điều chỉnh cách làm
+B2-12	demonstrate value	chứng minh giá trị
+B2-12	scale up the pilot	mở rộng thử nghiệm
+B2-13	horizontal axis	trục ngang
+B2-13	vertical axis	trục dọc
+B2-13	year-on-year change	thay đổi so với cùng kỳ
+B2-13	upward trend	xu hướng tăng
+B2-13	downward trend	xu hướng giảm
+B2-13	remain stable	giữ ổn định
+B2-13	reach a peak	đạt đỉnh
+B2-13	level off	chững lại
+B2-13	sharp decline	mức giảm mạnh
+B2-13	outlier	điểm ngoại lệ
+B2-13	percentage point	điểm phần trăm
+B2-13	draw a comparison	đưa ra so sánh
+B2-14	competing priorities	các ưu tiên xung đột
+B2-14	non-negotiable requirement	yêu cầu không thể nhượng bộ
+B2-14	be willing to concede	sẵn lòng nhượng bộ
+B2-14	reorder the backlog	sắp xếp lại danh sách việc
+B2-14	justify a priority	giải thích lý do ưu tiên
+B2-14	trade scope for time	đổi phạm vi lấy thời gian
+B2-14	reach a compromise	đi đến thỏa hiệp
+B2-14	give something up	từ bỏ một điều
+B2-14	protect critical work	bảo vệ việc thiết yếu
+B2-14	agree on a ranking	thống nhất thứ tự
+B2-14	revisit the decision	xem lại quyết định
+B2-14	keep an item on hold	tạm treo một mục
+B2-15	ambiguous wording	cách diễn đạt mơ hồ
+B2-15	clarify the intent	làm rõ ý định
+B2-15	pin down a definition	xác định rõ định nghĩa
+B2-15	probe for detail	hỏi sâu để lấy chi tiết
+B2-15	ask an open question	hỏi câu mở
+B2-15	validate an assumption	xác minh giả định
+B2-15	demonstrate with a scenario	minh họa qua tình huống
+B2-15	phrase it another way	diễn đạt cách khác
+B2-15	specify the exception	nêu ngoại lệ
+B2-15	capture the clarification	ghi lại phần làm rõ
+B2-15	agree on an interpretation	thống nhất cách hiểu
+B2-15	confirm in writing	xác nhận bằng văn bản
+B2-16	sensitive data	dữ liệu nhạy cảm
+B2-16	access control	kiểm soát truy cập
+B2-16	least privilege	quyền tối thiểu
+B2-16	encrypt at rest	mã hóa khi lưu trữ
+B2-16	data retention	lưu giữ dữ liệu
+B2-16	secure backup	bản sao lưu an toàn
+B2-16	grant temporary access	cấp quyền tạm thời
+B2-16	revoke access	thu hồi quyền
+B2-16	log access attempts	ghi lại lượt truy cập
+B2-16	mask personal identifiers	che thông tin định danh
+B2-16	report a data breach	báo sự cố lộ dữ liệu
+B2-16	review access rights	soát quyền truy cập
+B2-17	training data	dữ liệu huấn luyện
+B2-17	model output	đầu ra mô hình
+B2-17	language model	mô hình ngôn ngữ
+B2-17	human review	kiểm tra bởi con người
+B2-17	measure model performance	đo hiệu năng mô hình
+B2-17	training bias	thiên lệch từ huấn luyện
+B2-17	false positive	dương tính giả
+B2-17	false negative	âm tính giả
+B2-17	verify a generated claim	xác minh thông tin được tạo
+B2-17	set a confidence threshold	đặt ngưỡng tin cậy
+B2-17	define a fallback	xác định phương án dự phòng
+B2-17	document model limitations	ghi lại giới hạn của mô hình
+B2-18	manual workflow	quy trình thủ công
+B2-18	repeatable task	công việc có thể lặp lại
+B2-18	scheduled job	tác vụ theo lịch
+B2-18	automation rule	quy tắc tự động hóa
+B2-18	trigger an action	kích hoạt hành động
+B2-18	handle an exception	xử lý ngoại lệ
+B2-18	log a failure	ghi lại lỗi
+B2-18	retry the task	thử lại tác vụ
+B2-18	reduce repetitive work	giảm việc lặp
+B2-18	monitor the job	giám sát tác vụ
+B2-18	manual override	thao tác ghi đè thủ công
+B2-18	maintain the script	bảo trì tập lệnh
+B2-19	cost of living	chi phí sinh hoạt
+B2-19	labor market	thị trường lao động
+B2-19	job vacancy	vị trí tuyển dụng
+B2-19	wage growth	tăng trưởng tiền lương
+B2-19	purchasing power	sức mua
+B2-19	inflation rate	tỷ lệ lạm phát
+B2-19	skill shortage	thiếu người có kỹ năng
+B2-19	temporary contract	hợp đồng tạm thời
+B2-19	career transition	chuyển đổi nghề
+B2-19	economic downturn	suy giảm kinh tế
+B2-19	household income	thu nhập hộ gia đình
+B2-19	employment prospects	triển vọng việc làm
+B2-20	greenhouse gas	khí nhà kính
+B2-20	carbon footprint	dấu chân carbon
+B2-20	renewable energy	năng lượng tái tạo
+B2-20	extreme weather	thời tiết cực đoan
+B2-20	sea-level rise	mực nước biển dâng
+B2-20	reduce emissions	giảm phát thải
+B2-20	adapt to climate change	thích nghi với biến đổi khí hậu
+B2-20	energy efficiency	hiệu quả năng lượng
+B2-20	phase out coal	loại bỏ dần than đá
+B2-20	reach net zero	đạt phát thải ròng bằng không
+B2-20	protect vulnerable communities	bảo vệ cộng đồng dễ tổn thương
+B2-20	track emission reductions	theo dõi mức giảm phát thải
+B2-21	ethical dilemma	tình thế khó xử về đạo đức
+B2-21	informed consent	đồng thuận sau khi hiểu thông tin
+B2-21	fair treatment	đối xử công bằng
+B2-21	conflict of interest	xung đột lợi ích
+B2-21	unexpected harm	tác hại ngoài dự kiến
+B2-21	automated decision	quyết định tự động
+B2-21	weigh benefits against harms	cân nhắc lợi ích với tác hại
+B2-21	disclose a limitation	công bố giới hạn
+B2-21	set a safeguard	đặt biện pháp bảo vệ
+B2-21	be transparent about	minh bạch về
+B2-21	assign accountability	giao trách nhiệm giải trình
+B2-21	conduct an ethics review	thực hiện đánh giá đạo đức
+B2-22	primary source	nguồn sơ cấp
+B2-22	secondary source	nguồn thứ cấp
+B2-22	original context	bối cảnh gốc
+B2-22	check the publication date	kiểm tra ngày đăng
+B2-22	independent verification	xác minh độc lập
+B2-22	supporting evidence	bằng chứng hỗ trợ
+B2-22	misleading headline	tiêu đề gây hiểu lầm
+B2-22	selective quotation	trích dẫn có chọn lọc
+B2-22	identify a bias	nhận diện thiên lệch
+B2-22	cross-check a claim	đối chiếu một nhận định
+B2-22	trace it to the source	truy về nguồn
+B2-22	withhold judgment	tạm hoãn kết luận
+B2-23	make the case for	lập luận ủng hộ
+B2-23	argue against	lập luận phản đối
+B2-23	counterargument	phản luận
+B2-23	anticipate an objection	dự liệu phản đối
+B2-23	concede a point	thừa nhận một ý
+B2-23	challenge a premise	chất vấn tiền đề
+B2-23	draw a distinction	phân biệt hai điều
+B2-23	strengthen an argument	củng cố lập luận
+B2-23	avoid a false choice	tránh lựa chọn giả tạo
+B2-23	support with an example	hỗ trợ bằng ví dụ
+B2-23	rebut a claim	bác bỏ nhận định
+B2-23	reach a qualified conclusion	đưa kết luận có điều kiện
+B2-24	assume for a moment	giả sử trong chốc lát
+B2-24	hypothetical situation	tình huống giả định
+B2-24	under those conditions	trong điều kiện đó
+B2-24	worst-case scenario	kịch bản xấu nhất
+B2-24	best-case outcome	kết quả tốt nhất
+B2-24	if that were to happen	nếu điều đó xảy ra
+B2-24	think through the consequences	suy xét hệ quả
+B2-24	test the assumption	kiểm tra giả định
+B2-24	adjust the response	điều chỉnh cách phản hồi
+B2-24	prepare for uncertainty	chuẩn bị cho bất định
+B2-24	consider a different scenario	xét một kịch bản khác
+B2-24	explain the likely outcome	giải thích kết quả có khả năng xảy ra
+B2-25	technical proposal	đề xuất kỹ thuật
+B2-25	state the rationale	nêu cơ sở
+B2-25	justify the investment	giải thích lý do đầu tư
+B2-25	implementation cost	chi phí triển khai
+B2-25	long-term maintenance	bảo trì dài hạn
+B2-25	performance requirement	yêu cầu hiệu năng
+B2-25	offer a comparison	đưa ra so sánh
+B2-25	acknowledge a trade-off	thừa nhận đánh đổi
+B2-25	minimize disruption	giảm gián đoạn
+B2-25	present a fallback option	đưa phương án dự phòng
+B2-25	answer the objection	trả lời ý phản đối
+B2-25	recommend a next step	khuyến nghị bước tiếp
+C1-01	strategic objective	mục tiêu chiến lược
+C1-01	decision framework	khung ra quyết định
+C1-01	opportunity cost	chi phí cơ hội
+C1-01	decision under uncertainty	quyết định khi chưa chắc chắn
+C1-01	competing objective	mục tiêu đối chọi
+C1-01	weigh competing claims	cân nhắc các lập luận trái chiều
+C1-01	clarify the decision criteria	làm rõ tiêu chí quyết định
+C1-01	commit resources	dành nguồn lực
+C1-01	preserve flexibility	giữ khả năng linh hoạt
+C1-01	reassess the decision	đánh giá lại quyết định
+C1-01	identify a tipping point	xác định điểm xoay chuyển
+C1-01	make a reversible decision	đưa ra quyết định có thể đảo ngược
+C1-02	delegate authority	ủy quyền
+C1-02	hold someone accountable	yêu cầu ai chịu trách nhiệm
+C1-02	pursue a shared vision	theo đuổi tầm nhìn chung
+C1-02	exercise oversight	thực hiện giám sát
+C1-02	align incentives	điều chỉnh các động lực cho đồng nhất
+C1-02	foster trust	xây dựng lòng tin
+C1-02	establish a reporting line	thiết lập tuyến báo cáo
+C1-02	enforce a standard	thực thi tiêu chuẩn
+C1-02	empower a team	trao quyền cho nhóm
+C1-02	maintain checks and balances	duy trì cơ chế kiểm soát và cân bằng
+C1-02	address a governance gap	xử lý khoảng trống quản trị
+C1-02	succession planning	hoạch định kế nhiệm
+C1-03	change readiness	mức sẵn sàng thay đổi
+C1-03	build a coalition	xây liên minh
+C1-03	early adopter	người áp dụng sớm
+C1-03	engage a stakeholder	thu hút bên liên quan tham gia
+C1-03	resistance to change	phản kháng thay đổi
+C1-03	address objections	xử lý ý phản đối
+C1-03	embed new practices	đưa thực hành mới vào nề nếp
+C1-03	communicate the rationale	truyền đạt cơ sở quyết định
+C1-03	sequence the changes	sắp thứ tự thay đổi
+C1-03	measure adoption	đo mức áp dụng
+C1-03	surface hidden concerns	làm lộ lo ngại chưa nói
+C1-03	give people a stake	cho mọi người quyền lợi gắn với thay đổi
+C1-04	crisis response	ứng phó khủng hoảng
+C1-04	establish the facts	xác lập sự thật
+C1-04	contain the incident	khoanh vùng sự cố
+C1-04	activate a response plan	kích hoạt kế hoạch ứng phó
+C1-04	coordinate a response	điều phối phản ứng
+C1-04	issue a public statement	phát thông cáo
+C1-04	acknowledge uncertainty	thừa nhận điều chưa chắc
+C1-04	preserve essential services	giữ dịch vụ thiết yếu
+C1-04	restore operations	khôi phục vận hành
+C1-04	convene a briefing	triệu tập buổi cập nhật
+C1-04	communicate verified information	truyền đạt thông tin đã xác minh
+C1-04	conduct a post-incident review	đánh giá sau sự cố
+C1-05	weight of evidence	sức nặng của bằng chứng
+C1-05	methodological limitation	giới hạn phương pháp
+C1-05	sufficiently representative	đủ tính đại diện
+C1-05	confounding factor	yếu tố gây nhiễu
+C1-05	selection bias	thiên lệch chọn mẫu
+C1-05	generalize the findings	khái quát kết quả
+C1-05	replicate a finding	lặp lại kết quả
+C1-05	weaken a conclusion	làm yếu kết luận
+C1-05	draw a causal inference	suy luận nhân quả
+C1-05	corroborate a claim	đưa thêm căn cứ xác nhận
+C1-05	disconfirm a hypothesis	đưa căn cứ bác bỏ giả thuyết
+C1-05	provisional conclusion	kết luận tạm thời
+C1-06	underlying premise	tiền đề ngầm
+C1-06	line of reasoning	mạch lập luận
+C1-06	internal contradiction	mâu thuẫn nội tại
+C1-06	question the framing	chất vấn cách đặt vấn đề
+C1-06	address the strongest objection	xử lý phản đối mạnh nhất
+C1-06	grant the premise	chấp nhận tiền đề
+C1-06	follow to its logical conclusion	theo đến hệ quả logic
+C1-06	conflate two concepts	đánh đồng hai khái niệm
+C1-06	shift the burden of proof	chuyển gánh nặng chứng minh
+C1-06	propose a counterexample	nêu phản ví dụ
+C1-06	recast the argument	diễn đạt lại lập luận
+C1-06	qualify a categorical claim	giới hạn một khẳng định tuyệt đối
+C1-07	policy intervention	biện pháp can thiệp chính sách
+C1-07	intended beneficiary	đối tượng hưởng lợi dự kiến
+C1-07	public consultation	tham vấn công chúng
+C1-07	implementation framework	khung triển khai
+C1-07	fiscal impact	tác động ngân sách
+C1-07	distributional effect	tác động phân bổ
+C1-07	unintended consequence	hệ quả ngoài dự kiến
+C1-07	allocate public funds	phân bổ ngân sách công
+C1-07	enforce a regulation	thực thi quy định
+C1-07	evaluate policy outcomes	đánh giá kết quả chính sách
+C1-07	phase in a measure	áp dụng biện pháp dần dần
+C1-07	weigh the public interest	cân nhắc lợi ích công
+C1-08	global supply chain	chuỗi cung ứng toàn cầu
+C1-08	cross-border trade	thương mại xuyên biên giới
+C1-08	market integration	hội nhập thị trường
+C1-08	trade barrier	rào cản thương mại
+C1-08	economic interdependence	sự phụ thuộc kinh tế lẫn nhau
+C1-08	foreign direct investment	đầu tư trực tiếp nước ngoài
+C1-08	offshore production	sản xuất ở nước ngoài
+C1-08	labor mobility	tính di động lao động
+C1-08	localize production	địa phương hóa sản xuất
+C1-08	exposure to shocks	mức dễ chịu cú sốc
+C1-08	diversify suppliers	đa dạng hóa nhà cung cấp
+C1-08	preserve cultural identity	giữ bản sắc văn hóa
+C1-09	fiduciary duty	nghĩa vụ ủy thác
+C1-09	corporate accountability	trách nhiệm giải trình của doanh nghiệp
+C1-09	whistleblower protection	bảo vệ người tố giác
+C1-09	ethical supply chain	chuỗi cung ứng có đạo đức
+C1-09	responsible sourcing	tìm nguồn cung có trách nhiệm
+C1-09	duty of care	nghĩa vụ cẩn trọng
+C1-09	disclose a conflict	công khai xung đột
+C1-09	conduct due diligence	thẩm định kỹ lưỡng
+C1-09	set a precedent	tạo tiền lệ
+C1-09	report misconduct	báo cáo sai phạm
+C1-09	put integrity first	ưu tiên sự liêm chính
+C1-09	take remedial action	thực hiện biện pháp khắc phục
+C1-10	privacy by design	quyền riêng tư ngay từ khâu thiết kế
+C1-10	data minimization	giảm thiểu dữ liệu thu thập
+C1-10	purpose limitation	giới hạn mục đích sử dụng
+C1-10	data subject	chủ thể dữ liệu
+C1-10	consent withdrawal	rút lại sự đồng thuận
+C1-10	metadata exposure	lộ siêu dữ liệu
+C1-10	threat model	mô hình mối đe dọa
+C1-10	security control	biện pháp kiểm soát bảo mật
+C1-10	incident disclosure	công bố sự cố
+C1-10	access audit	kiểm toán quyền truy cập
+C1-10	take proportional measures	áp dụng biện pháp tương xứng
+C1-10	balance privacy and usability	cân bằng riêng tư và khả năng sử dụng
+C1-11	job displacement	sự mất việc do thay đổi
+C1-11	task augmentation	hỗ trợ nâng hiệu quả nhiệm vụ
+C1-11	workforce reskilling	đào tạo lại lực lượng lao động
+C1-11	transferable skill	kỹ năng chuyển đổi
+C1-11	productivity gain	mức tăng năng suất
+C1-11	human oversight	giám sát của con người
+C1-11	distribution of gains	phân bổ lợi ích
+C1-11	occupational transition	chuyển đổi nghề nghiệp
+C1-11	widen a skills gap	nới rộng khoảng cách kỹ năng
+C1-11	design a retraining program	thiết kế chương trình đào tạo lại
+C1-11	redefine a role	định nghĩa lại vai trò
+C1-11	negotiate worker protections	đàm phán biện pháp bảo vệ lao động
+C1-12	system boundary	ranh giới hệ thống
+C1-12	synchronous dependency	phụ thuộc đồng bộ
+C1-12	loose coupling	liên kết lỏng
+C1-12	fault isolation	cô lập lỗi
+C1-12	single point of failure	điểm lỗi duy nhất
+C1-12	service-level objective	mục tiêu cấp độ dịch vụ
+C1-12	consistency guarantee	bảo đảm tính nhất quán
+C1-12	observability	khả năng quan sát hệ thống
+C1-12	architectural trade-off	đánh đổi kiến trúc
+C1-12	justify a design constraint	giải thích ràng buộc thiết kế
+C1-12	evaluate operational complexity	đánh giá độ phức tạp vận hành
+C1-12	preserve compatibility	giữ tính tương thích
+C1-13	transition architecture	kiến trúc chuyển tiếp
+C1-13	parallel operation	vận hành song song
+C1-13	dependency mapping	lập sơ đồ phụ thuộc
+C1-13	decommission a legacy system	ngừng hệ thống cũ
+C1-13	migration wave	đợt chuyển đổi
+C1-13	reconcile divergent data	đối soát dữ liệu khác biệt
+C1-13	operational readiness	sẵn sàng vận hành
+C1-13	define rollback triggers	xác định điều kiện quay lui
+C1-13	limit the blast radius	giới hạn vùng ảnh hưởng
+C1-13	pinpoint a migration risk	xác định chính xác rủi ro chuyển đổi
+C1-13	protect business continuity	bảo đảm hoạt động kinh doanh liên tục
+C1-13	sequence the cutover	thiết kế thứ tự chuyển đổi
+C1-14	data stewardship	trách nhiệm quản lý dữ liệu
+C1-14	data lineage	dòng nguồn gốc dữ liệu
+C1-14	quality dimension	khía cạnh chất lượng
+C1-14	validation rule	quy tắc xác thực
+C1-14	authoritative source	nguồn dữ liệu có thẩm quyền
+C1-14	reconcile discrepancies	đối soát chênh lệch
+C1-14	monitor completeness	theo dõi độ đầy đủ
+C1-14	detect schema drift	phát hiện trôi lược đồ
+C1-14	assign data ownership	giao quyền sở hữu dữ liệu
+C1-14	trace downstream impact	truy tác động phía sau
+C1-14	govern reference data	quản trị dữ liệu tham chiếu
+C1-14	remediate a quality issue	khắc phục vấn đề chất lượng
+C1-15	risk appetite	khẩu vị rủi ro
+C1-15	control effectiveness	hiệu quả kiểm soát
+C1-15	systemic vulnerability	điểm yếu mang tính hệ thống
+C1-15	dependency concentration	tập trung phụ thuộc
+C1-15	stress-test assumptions	kiểm tra giả định trong điều kiện căng thẳng
+C1-15	aggregate the exposure	tổng hợp mức rủi ro
+C1-15	define risk tolerance	xác định mức chịu rủi ro
+C1-15	implement a compensating control	triển khai kiểm soát bù
+C1-15	monitor leading indicators	theo dõi chỉ báo sớm
+C1-15	prioritize remediation	ưu tiên khắc phục
+C1-15	justify accepting a risk	giải thích việc chấp nhận rủi ro
+C1-15	commission an independent review	yêu cầu đánh giá độc lập
+C1-16	executive summary	tóm tắt điều hành
+C1-16	decision request	đề nghị ra quyết định
+C1-16	material impact	tác động đáng kể
+C1-16	headline figure	số liệu chính
+C1-16	state the bottom line	nêu kết luận chính
+C1-16	tailor the message	điều chỉnh thông điệp
+C1-16	handle interruptions	xử lý gián đoạn
+C1-16	frame the recommendation	định hình khuyến nghị
+C1-16	distill a complex issue	chắt lọc vấn đề phức tạp
+C1-16	address a strategic concern	giải quyết lo ngại chiến lược
+C1-16	present a decision-ready option	trình phương án đủ để quyết định
+C1-16	close with an explicit ask	kết bằng yêu cầu rõ
+C1-17	negotiation leverage	lợi thế đàm phán
+C1-17	fallback position	phương án dự phòng
+C1-17	reservation point	ngưỡng chấp nhận
+C1-17	mutual interest	lợi ích chung
+C1-17	conditional concession	nhượng bộ có điều kiện
+C1-17	reframe the demand	định hình lại yêu cầu
+C1-17	explore a package deal	thăm dò thỏa thuận trọn gói
+C1-17	preserve the relationship	giữ mối quan hệ
+C1-17	clarify the mandate	làm rõ thẩm quyền
+C1-17	resolve an impasse	hóa giải bế tắc
+C1-17	offer reciprocal terms	đưa điều khoản có đi có lại
+C1-17	document a provisional agreement	ghi lại thỏa thuận tạm
+C1-18	plain-language explanation	giải thích bằng lời dễ hiểu
+C1-18	accessible analogy	phép so sánh dễ tiếp cận
+C1-18	omit a technical detail	lược bỏ chi tiết kỹ thuật
+C1-18	check understanding	kiểm tra mức hiểu
+C1-18	avoid technical jargon	tránh biệt ngữ kỹ thuật
+C1-18	explain the mechanism	giải thích cơ chế
+C1-18	anchor the idea in an example	gắn ý với ví dụ
+C1-18	explain the practical consequence	giải thích hệ quả thực tế
+C1-18	translate a metric into impact	diễn giải chỉ số thành ảnh hưởng
+C1-18	clarify the limits of an analogy	làm rõ giới hạn phép so sánh
+C1-18	adapt to the listener	điều chỉnh theo người nghe
+C1-18	restate in simpler terms	nói lại đơn giản hơn
+C1-19	synthesize perspectives	tổng hợp các góc nhìn
+C1-19	overlapping priorities	các ưu tiên giao nhau
+C1-19	competing interpretation	cách hiểu cạnh tranh
+C1-19	common thread	điểm xuyên suốt
+C1-19	preserve a distinction	giữ một điểm phân biệt
+C1-19	surface an assumption	khai mở một giả định
+C1-19	reconcile divergent accounts	dung hòa các cách kể khác nhau
+C1-19	represent a minority view	trình bày quan điểm thiểu số
+C1-19	acknowledge tension	thừa nhận điểm căng thẳng
+C1-19	offer a coherent synthesis	đưa bản tổng hợp mạch lạc
+C1-19	establish shared ground	xác lập điểm chung
+C1-19	identify an unresolved question	xác định câu hỏi còn mở
+C1-20	defend a recommendation	bảo vệ khuyến nghị
+C1-20	subject to scrutiny	chịu xem xét kỹ
+C1-20	anticipate a counterfactual	dự liệu điều giả định khác thực tế
+C1-20	respond under pressure	trả lời dưới áp lực
+C1-20	pinpoint the disagreement	xác định đúng chỗ bất đồng
+C1-20	concede a weakness	thừa nhận điểm yếu
+C1-20	revise a claim	sửa lại khẳng định
+C1-20	challenge an assumption	chất vấn giả định
+C1-20	draw on supporting evidence	dẫn bằng chứng hỗ trợ
+C1-20	resist overstatement	tránh nói quá mức
+C1-20	articulate a defensible position	trình bày lập trường có thể bảo vệ
+C1-20	state the conditions for approval	nêu điều kiện phê duyệt

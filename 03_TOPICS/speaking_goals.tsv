@@ -1,0 +1,121 @@
+topic	prompt
+PRE_A1-01	Say your name and spell it slowly.
+PRE_A1-02	Greet someone in the morning and say goodbye.
+PRE_A1-03	Say where you are from and where you live.
+PRE_A1-04	Give the day, date and time of a meeting.
+PRE_A1-05	Point to two people in a family photo and name them.
+PRE_A1-06	Describe three things in your bag by color.
+PRE_A1-07	Explain where three objects are in your room.
+PRE_A1-08	Tell someone what you want to eat and drink.
+PRE_A1-09	Put morning, afternoon and evening activities in order.
+PRE_A1-10	Ask a classmate three simple questions about themselves.
+A2-01	Retell yesterday in order and add one surprise.
+A2-02	Tell a memory and explain why it stayed with you.
+A2-03	Agree on a weekend plan and suggest a backup.
+A2-04	Describe one goal and say what you will do first.
+A2-05	Book a room and confirm fees and checkout time.
+A2-06	Compare two ways to travel and explain your choice.
+A2-07	Find your gate after a flight delay.
+A2-08	Explain a faulty purchase and ask for a suitable replacement.
+A2-09	Explain symptoms and ask what to do next.
+A2-10	Reschedule an appointment and confirm the new time.
+A2-11	Leave a short message and request a callback.
+A2-12	Invite a friend, then decline politely and suggest another day.
+A2-13	Describe how a person behaves in two situations.
+A2-14	Compare two products for a friend with a fixed budget.
+A2-15	Recommend a short visit to your city.
+A2-16	Compare living in the countryside with staying in town.
+A2-17	Recommend a film without revealing the ending.
+A2-18	Explain why you like a song and describe a live performance.
+A2-19	Explain how you use social media and manage notifications.
+A2-20	Explain a device problem and say what you already tried.
+B1-01	Describe a responsibility you held and give an example.
+B1-02	Use an example from work to answer an interview question.
+B1-03	Pitch a project in one minute and explain what success looks like.
+B1-04	Teach a newcomer how to complete a work process.
+B1-05	Open a meeting, invite input and agree on the next action.
+B1-06	Report what is done, blocked and planned next.
+B1-07	Describe a software issue in terms a teammate can reproduce.
+B1-08	Separate the likely cause from the symptom in a short explanation.
+B1-09	Offer two solutions and say which you would try first.
+B1-10	Ask a colleague for help and confirm who will do what.
+B1-11	Give one specific piece of feedback and a helpful suggestion.
+B1-12	Agree with part of an argument and explain your reservation.
+B1-13	Compare two options and identify the trade-off that matters most.
+B1-14	Open a short presentation, connect two ideas and finish clearly.
+B1-15	Explain how you would recover a day with too much to do.
+B1-16	Agree on remote working hours and communication rules.
+B1-17	Clear up a misunderstanding between colleagues from different backgrounds.
+B1-18	Describe a career goal and a realistic next step.
+B1-19	Describe a learning habit and explain how you check it works.
+B1-20	Explain how one device helps and where it gets in the way.
+B1-21	Compare two learning options and recommend one.
+B1-22	Propose one practical change to reduce household waste.
+B1-23	Explain a spending decision on a limited monthly budget.
+B1-24	Tell a short story with a turning point and a consequence.
+B1-25	State each side's concern and propose a compromise.
+B2-01	Turn a vague feature request into testable acceptance criteria.
+B2-02	Prioritize test work when time and devices are limited.
+B2-03	Explain what evidence would show that a test has passed.
+B2-04	Rank three reported bugs and justify the order.
+B2-05	Explain why an observed correlation is insufficient to establish a root cause.
+B2-06	Brief a team on migrating from AIX to Linux with a fallback.
+B2-07	Explain how you would use logs and metrics to investigate a slowdown.
+B2-08	Report a material risk with an owner and a mitigation plan.
+B2-09	Renegotiate a deadline by offering a change in scope.
+B2-10	Chair a meeting with one disagreement and close with decisions.
+B2-11	Acknowledge a complaint and offer a specific next update.
+B2-12	Pitch a small process improvement and define a measure of success.
+B2-13	Describe a trend and make clear what the chart cannot show.
+B2-14	Negotiate on priority with two teams and identify what can wait.
+B2-15	Interview a stakeholder and test a proposed interpretation.
+B2-16	Explain how a team should protect sensitive customer data.
+B2-17	Explain where a model helps and how you would check its output.
+B2-18	Choose a step to automate and explain the checks you would keep.
+B2-19	Discuss how a change in the economy affects two groups of workers.
+B2-20	Compare one mitigation measure and one adaptation measure.
+B2-21	Discuss a technology decision that benefits one group and risks harming another.
+B2-22	Compare two accounts of the same event and judge their evidence.
+B2-23	Present the strongest argument on each side and give a qualified conclusion.
+B2-24	React to a change of assumptions and revise your proposed response.
+B2-25	Defend a technical recommendation against a cost objection.
+C1-01	Recommend a decision under uncertainty and specify when to revisit it.
+C1-02	Resolve a governance dispute over delegated authority.
+C1-03	Lead a change that two groups view differently.
+C1-04	Give a crisis update without presenting assumptions as facts.
+C1-05	Evaluate a causal claim and suggest a stronger test of it.
+C1-06	Challenge an argument while preserving its strongest point.
+C1-07	Compare two policy designs and explain who bears the cost.
+C1-08	Explain how a global supply shock affects local businesses.
+C1-09	Explain how a company should respond when incentives reward harmful behavior.
+C1-10	Explain to leaders how privacy risks differ from security risks.
+C1-11	Discuss who gains and loses when AI reshapes a profession.
+C1-12	Compare two architectural choices with competing reliability and complexity demands.
+C1-13	Defend a phased system migration to stakeholders who fear disruption.
+C1-14	Propose a governance process for unreliable data shared across teams.
+C1-15	Defend a risk threshold and say how you would monitor it.
+C1-16	Brief leadership in ninety seconds and request a clear decision.
+C1-17	Identify a shared interest when a client asks for impossible terms.
+C1-18	Explain an abstract technical concept in two audience-appropriate ways.
+C1-19	Summarize contrasting views and identify a shared goal.
+C1-20	Defend a proposal under questioning and revise a claim when challenged.
+A1-01	Introduce yourself and ask one follow-up question.
+A1-02	Describe three people in your family.
+A1-03	Describe a friend and suggest meeting after class.
+A1-04	Say what you do and describe one duty.
+A1-05	Describe a weekday from wake-up to bedtime.
+A1-06	Talk about a hobby and invite someone to try it.
+A1-07	Agree on a weekend activity and a time to meet.
+A1-08	Describe a favorite dish and ask about someone else's.
+A1-09	Order a meal, ask for a change and request the bill.
+A1-10	Compare two prices and choose how to pay.
+A1-11	Ask for a different size or color and try it on.
+A1-12	Describe today's weather and choose what to bring.
+A1-13	Describe your home and its location.
+A1-14	Explain how you get to work or school.
+A1-15	Give someone three directions to a nearby place.
+A1-16	Ask a classmate about the schedule and homework.
+A1-17	Describe how you feel and ask for an appointment.
+A1-18	Describe how a friend looks and acts.
+A1-19	Describe a place people can visit near your home.
+A1-20	Tell someone three things you did today in order.

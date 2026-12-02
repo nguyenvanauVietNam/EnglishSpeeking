@@ -1,0 +1,73 @@
+name: GitHub Pages and web release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          python3 scripts/build_html.py
+          python3 scripts/verify_published.py
+          python3 scripts/package_pages.py
+      - if: github.ref == 'refs/heads/main'
+        run: unzip -q dist/Hiwamari-GitHub-Pages.zip -d dist/pages
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/pages
+      - if: startsWith(github.ref, 'refs/tags/v')
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-release
+          path: dist/Hiwamari-GitHub-Pages.zip
+          if-no-files-found: error
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: web-release
+      - name: Publish web ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" Hiwamari-GitHub-Pages.zip --clobber
+          else
+            gh release create "$RELEASE_TAG" Hiwamari-GitHub-Pages.zip \
+              --verify-tag --title "Hiwamari $RELEASE_TAG · GitHub Pages" \
+              --notes "Bản web Hiwamari với 1.080 bài học, MP3 hội thoại, từ vựng và Sổ tay. Micro hỗ trợ thu và nghe lại. Chấm điểm tự động cần bản chạy bằng Python."
+          fi

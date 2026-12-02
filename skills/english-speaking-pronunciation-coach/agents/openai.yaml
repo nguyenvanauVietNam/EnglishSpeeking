@@ -1,0 +1,3 @@
+interface:
+  display_name: "English Speaking Pronunciation Coach"
+  short_description: "Build Speaking HTML and Python voice feedback from Markdown"
