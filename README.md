@@ -6,7 +6,7 @@
 
 Bản web có 1.080 bài, MP3 hội thoại, từ vựng và Sổ tay. Trình duyệt hỗ trợ micro có thể thu âm và nghe lại. Để chấm điểm đọc hoặc phát âm tự động, dùng bản chạy trên Windows theo hướng dẫn bên dưới. Nếu đã học trên máy, hãy xuất bản sao JSON từ Sổ tay rồi nhập vào Sổ tay trên GitHub Pages.
 
-Khi đẩy lên nhánh `main`, GitHub Actions kiểm tra bài học và cập nhật GitHub Pages. Trong **Settings → Pages → Source**, chọn **GitHub Actions** cho lần thiết lập đầu tiên. Đẩy tag dạng `v1.0.0` để tạo GitHub Release kèm `Hiwamari-GitHub-Pages.zip`.
+Khi đẩy lên nhánh `main`, GitHub Actions kiểm tra bài học và cập nhật GitHub Pages. Trong **Settings → Pages → Source**, chọn **GitHub Actions** cho lần thiết lập đầu tiên. Sau khi đã đẩy nhánh, đẩy tag phiên bản bằng một lệnh Git riêng để tạo GitHub Release kèm `Hiwamari-GitHub-Pages.zip`.
 
 Để tạo ZIP trên Windows, chạy từ thư mục dự án.
 
